@@ -1,3 +1,5 @@
-# Avantasia Collaboration Network
+# Avantasia Collaboration Network - expanded v2
 
-Flat Streamlit app. Put all files in the GitHub repository root. The app reads `nodes.csv` and `edges.csv`; if CSV parsing fails, it uses an embedded backup dataset instead of crashing.
+Flat Streamlit app, no folders. Replace all root files.
+
+This version expands the graph with more Avantasia guests, album/era nodes, Jørn Lande projects, Helloween/Masterplan/Gamma Ray links, Ayreon-adjacent links, and live/session musicians. CSV files are fully quoted; if CSV parsing fails the embedded fallback dataset in app.py keeps the app running.

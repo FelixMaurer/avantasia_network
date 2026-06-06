@@ -17,8 +17,8 @@ EMBEDDED_EDGES = [{'source': 'avantasia', 'target': 'tobias_sammet', 'relation':
 
 st.set_page_config(page_title="Avantasia Collaboration Network", layout="wide")
 
-TYPE_COLORS = {"project": "#d99000", "artist": "#6aa6ff", "band": "#8bd17c"}
-TYPE_SHAPES = {"project": "star", "artist": "dot", "band": "box"}
+TYPE_COLORS = {"project": "#d99000", "album": "#c084fc", "artist": "#6aa6ff", "band": "#8bd17c"}
+TYPE_SHAPES = {"project": "star", "album": "diamond", "artist": "dot", "band": "box"}
 
 
 def clean_text(value: object) -> str:
@@ -151,7 +151,7 @@ def detail_card(title: str, rows: list[tuple[str, str]]):
 nodes, edges, used_fallback, fallback_message = load_tables()
 
 st.title("Avantasia Collaboration Network")
-st.caption("Interactive physics map of Avantasia guests, bands, side projects and cross-links. Flat files only: app.py, nodes.csv, edges.csv.")
+st.caption("Expanded interactive physics map of Avantasia guests, bands, side projects, albums and cross-links. Flat files only: app.py, nodes.csv, edges.csv.")
 if used_fallback:
     st.warning("CSV loading failed, so the app is using its embedded backup dataset instead of crashing. Replace nodes.csv and edges.csv from the ZIP when convenient. Details: " + fallback_message)
 st.write(f"Showing **{len(nodes)} nodes** and **{len(edges)} relationships**.")
